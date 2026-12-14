@@ -57,7 +57,3 @@ This project was built with an autonomous, completion-driven agent loop in Claud
 That build method is separate from the product. At runtime the app runs on its own, with no dependency on Claude Code or any local tooling.
 
 Document classification started on Anthropic's Claude (Sonnet) in an earlier stage of the build, then migrated to DeepSeek V3 to cut inference cost sharply once the approach was proven. Live classification and follow-up drafting now run on DeepSeek, with OpenAI used for embeddings.
-
----
-
-Built by Jack David.
